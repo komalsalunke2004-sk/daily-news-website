@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Daily News</title>
+    <link rel="stylesheet" href="style.css">
+</head>    
+<body>
+    <header class="site-header">
+    <h1>Daily News</h1>
+    <p>Your daily dose of the latest headlines</p>
+</header>
+    <input type="text" id="searchInput" placeholder="Search news...">
+    <div id="categories">
+    <button onclick="getNews('all')">All</button>
+    <button onclick="getNews('india')">India</button>
+    <button onclick="getNews('business')">Business</button>
+    <button onclick="getNews('technology')">Technology</button>
+    <button onclick="getNews('sports')">Sports</button>
+    <button onclick="getNews('entertainment')">Entertainment</button>
+</div>
+    <h2>Latest News</h2>
+    <div id="news-container"></div>
+    <script src="./script.js"></script>
+</body>
+</html>
