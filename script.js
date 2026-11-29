@@ -28,7 +28,7 @@ if (activeButton) {
         .then(response => response.json())
         .then(data => {
             if (data.status !== "ok") {
-                container.innerHTML = "<p>News load nahi hui!</p>";
+                container.innerHTML = "<p>News is temporarily unavailable.</p>";
                 return;
             }
 
@@ -36,7 +36,7 @@ if (activeButton) {
             displayNews(allNews);
         })
         .catch(error => {
-            container.innerHTML = "<h3>News load nahi hui!</h3>";
+            container.innerHTML = "<h3>News is temporarily unavailable.</h3>";
             console.log(error);
         });
 }
